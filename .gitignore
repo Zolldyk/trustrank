@@ -1,0 +1,41 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.pkl
+.pytest_cache/
+*.py[cod]
+*$py.class
+
+# Node.js
+node_modules/
+.env
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build
+dist/
+build/
+*.egg
+
+# Development/Documentation (BMAD framework)
+.bmad-core/
+.claude/
+.ignore/
+docs/
+*.md
+!README.md
