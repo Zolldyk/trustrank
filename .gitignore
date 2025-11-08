@@ -38,4 +38,9 @@ build/
 .ignore/
 docs/
 *.md
-!README.md
+!/README.md
+
+# Cloned reference repositories
+dkg-engine/ot-node/
+dkg-node/dkg-node/
+ot-node/
