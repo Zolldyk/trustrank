@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrustRank Payment Token Generator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      max-width: 700px;
+      width: 100%;
+      padding: 40px;
+      min-width: 320px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #2d3748;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #718096;
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .section {
+      margin-bottom: 32px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 12px;
+    }
+
+    .section p {
+      font-size: 16px;
+      color: #4a5568;
+      margin-bottom: 12px;
+    }
+
+    .btn-generate {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 14px 32px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    }
+
+    .btn-generate:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(102, 126, 234, 0.6);
+    }
+
+    .btn-generate:active {
+      transform: translateY(0);
+    }
+
+    .token-display {
+      background: #f7fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 20px;
+      display: none;
+    }
+
+    .token-display.visible {
+      display: block;
+    }
+
+    .token-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #4a5568;
+      margin-bottom: 8px;
+    }
+
+    .token-value {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 14px;
+      background: white;
+      border: 1px solid #cbd5e0;
+      border-radius: 4px;
+      padding: 12px;
+      word-break: break-all;
+      color: #2d3748;
+      user-select: all;
+    }
+
+    .instructions {
+      background: #edf2f7;
+      border-left: 4px solid #667eea;
+      padding: 16px;
+      margin-top: 20px;
+      border-radius: 4px;
+    }
+
+    .instructions h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 8px;
+    }
+
+    .instructions ol {
+      margin-left: 20px;
+      color: #4a5568;
+    }
+
+    .instructions li {
+      margin-bottom: 8px;
+    }
+
+    .code-block {
+      background: #2d3748;
+      color: #e2e8f0;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 13px;
+      padding: 16px;
+      border-radius: 6px;
+      overflow-x: auto;
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+
+    .note {
+      background: #fff5f5;
+      border: 1px solid #feb2b2;
+      border-radius: 6px;
+      padding: 12px;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #742a2a;
+    }
+
+    .note strong {
+      font-weight: 600;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 24px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .btn-generate {
+        padding: 12px 24px;
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>TrustRank Payment Token Generator</h1>
+    <p class="subtitle">x402 Micropayment Protocol Simulator</p>
+
+    <div class="section">
+      <h2>What is x402?</h2>
+      <p>
+        The x402 protocol extends HTTP 402 "Payment Required" to enable micropayment-gated API access.
+        This demonstrates how AI agents can participate in a trust marketplace by paying for reputation queries.
+      </p>
+      <p>
+        <strong>MVP Note:</strong> This implementation uses simple UUID token validation.
+        Production would use cryptographic payment proofs and on-chain verification.
+      </p>
+    </div>
+
+    <div class="section">
+      <button class="btn-generate" id="generateBtn">Generate Payment Token</button>
+
+      <div class="token-display" id="tokenDisplay">
+        <div class="token-label">Your Payment Token:</div>
+        <div class="token-value" id="tokenValue"></div>
+      </div>
+    </div>
+
+    <div class="instructions">
+      <h3>How to Use This Token:</h3>
+      <ol>
+        <li>Click "Generate Payment Token" above to create a new UUID token</li>
+        <li>Copy the generated token (click to select all)</li>
+        <li>Add the token to <code>/mock-data/payment-tokens.json</code> with <code>"valid": true</code></li>
+        <li>Include the token in the <code>X-Payment-Token</code> header when calling API endpoints</li>
+      </ol>
+
+      <div class="code-block">curl -H "X-Payment-Token: YOUR_TOKEN_HERE" \
+  http://localhost:3000/reputation/twitter/@example</div>
+    </div>
+
+    <div class="note">
+      <strong>Important:</strong> Generated tokens are random UUIDs. You must manually add them to
+      <code>/mock-data/payment-tokens.json</code> with <code>"valid": true</code> for the API to accept them.
+    </div>
+  </div>
+
+  <script>
+    // UUID v4 generator function
+    function generateUUID() {
+      // Check if crypto.randomUUID is available (modern browsers)
+      if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+        return crypto.randomUUID();
+      }
+
+      // Fallback implementation for older browsers
+      return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+        const r = Math.random() * 16 | 0;
+        const v = c === 'x' ? r : (r & 0x3 | 0x8);
+        return v.toString(16);
+      });
+    }
+
+    // Handle generate button click
+    document.getElementById('generateBtn').addEventListener('click', function() {
+      const token = generateUUID();
+      const tokenValueEl = document.getElementById('tokenValue');
+      const tokenDisplayEl = document.getElementById('tokenDisplay');
+
+      tokenValueEl.textContent = token;
+      tokenDisplayEl.classList.add('visible');
+
+      // Update curl example with actual token
+      const codeBlock = document.querySelector('.code-block');
+      codeBlock.textContent = `curl -H "X-Payment-Token: ${token}" \\
+  http://localhost:3000/reputation/twitter/@example`;
+    });
+
+    // Allow click-to-select on token value
+    document.getElementById('tokenValue').addEventListener('click', function() {
+      const range = document.createRange();
+      range.selectNodeContents(this);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+    });
+  </script>
+</body>
+</html>

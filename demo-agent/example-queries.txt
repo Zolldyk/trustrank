@@ -1,0 +1,116 @@
+=== TrustRank Demo Agent - Example Queries ===
+
+This file contains sample queries demonstrating the agent's reputation-based filtering capabilities.
+
+---
+
+EXAMPLE 1: Mixed Reputation Sources
+====================================
+
+Input Question:
+"What are people saying about blockchain?"
+
+Sample Posts Used:
+- Post IDs: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 (all posts from sample-posts.json)
+
+Expected Reputation Scores:
+- @vitalik (twitter): 0.92 ✓ Trusted
+- crypto_bot_123 (reddit): 0.12 ✗ Filtered
+- @elonmusk (twitter): 0.87 ✓ Trusted
+- scam_account (tiktok): 0.08 ✗ Filtered
+- @climate_scientist (twitter): 0.78 ✓ Trusted
+- blockchain_skeptic (reddit): 0.48 ✗ Filtered (below 0.5 threshold)
+- tech_educator (youtube): 0.65 ✓ Trusted
+- @satoshi_wannabe (twitter): 0.22 ✗ Filtered
+- enterprise_cto (reddit): 0.71 ✓ Trusted
+- @sec_regulator (twitter): 0.82 ✓ Trusted
+
+Expected Output:
+Based on trusted sources, blockchain technology enables trustless coordination at scale (@vitalik,
+score: 0.92) and has potential for transforming digital transactions and ownership (@elonmusk,
+score: 0.87). However, energy consumption concerns must be addressed (@climate_scientist, score: 0.78).
+Real-world implementations show promise in supply chain tracking (enterprise_cto, score: 0.71), though
+challenges remain around scalability and UX (tech_educator, score: 0.65). Regulatory frameworks are
+evolving to balance innovation with consumer protection (@sec_regulator, score: 0.82).
+
+Filtered: 4 sources (crypto_bot_123, scam_account, blockchain_skeptic, @satoshi_wannabe)
+Trusted: 6 sources
+
+---
+
+EXAMPLE 2: Mostly High-Reputation Sources
+==========================================
+
+Input Question:
+"What do experts think about blockchain technology?"
+
+Sample Posts Used:
+- Post IDs: 1, 3, 5, 7, 9, 10
+
+Expected Reputation Scores:
+- @vitalik (twitter): 0.92 ✓ Trusted
+- @elonmusk (twitter): 0.87 ✓ Trusted
+- @climate_scientist (twitter): 0.78 ✓ Trusted
+- tech_educator (youtube): 0.65 ✓ Trusted
+- enterprise_cto (reddit): 0.71 ✓ Trusted
+- @sec_regulator (twitter): 0.82 ✓ Trusted
+
+Expected Output:
+Expert consensus highlights blockchain's innovation in combining cryptographic primitives with economic
+incentives (@vitalik, score: 0.92). Applications in supply chain, identity verification, and digital
+ownership show promise (@elonmusk, score: 0.87). Enterprise pilots demonstrate value in multi-party
+trust scenarios (enterprise_cto, score: 0.71). However, experts emphasize the need to address energy
+concerns (@climate_scientist, score: 0.78), scalability challenges (tech_educator, score: 0.65), and
+regulatory compliance (@sec_regulator, score: 0.82).
+
+Filtered: 0 sources
+Trusted: 6 sources
+
+---
+
+EXAMPLE 3: Mostly Low-Reputation Sources (Heavy Filtering)
+===========================================================
+
+Input Question:
+"What are people saying about crypto investments?"
+
+Sample Posts Used:
+- Post IDs: 2, 4, 6, 8
+
+Expected Reputation Scores:
+- crypto_bot_123 (reddit): 0.12 ✗ Filtered
+- scam_account (tiktok): 0.08 ✗ Filtered
+- blockchain_skeptic (reddit): 0.48 ✗ Filtered (below 0.5 threshold)
+- @satoshi_wannabe (twitter): 0.22 ✗ Filtered
+
+Expected Output:
+Warning: Unable to generate reliable answer. All sources failed reputation threshold (minimum 0.5).
+4 sources were filtered due to low trustworthiness. Please provide higher-quality sources or consult
+verified experts.
+
+Filtered: 4 sources
+Trusted: 0 sources
+
+---
+
+RUNNING THE DEMO:
+
+Prerequisites:
+1. API server running on http://localhost:3000
+2. Valid payment token available in /mock-data/payment-tokens.json
+3. Python dependencies installed: pip install -r requirements.txt
+
+Command:
+python demo-agent/agent.py "What are people saying about blockchain?"
+
+Expected Execution Time:
+- 10 sources × ~500ms API response = ~5 seconds
+- Well under 30-second performance requirement
+
+Output Format:
+- Question display
+- Source count
+- Per-source reputation check with score and decision
+- Filtering summary (trusted vs filtered counts)
+- Final answer with citations
+- Total execution time

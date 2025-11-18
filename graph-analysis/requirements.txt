@@ -5,3 +5,4 @@ scipy>=1.10
 PyLD>=2.0
 requests>=2.31
 SPARQLWrapper>=2.0
+matplotlib>=3.5

@@ -1,0 +1,85 @@
+{
+  "question": "What are people saying about blockchain?",
+  "posts": [
+    {
+      "id": 1,
+      "platform": "twitter",
+      "author": "@vitalik",
+      "content": "Blockchain technology enables trustless coordination at scale. The key innovation is combining cryptographic primitives with economic incentives to create systems that don't require traditional trust assumptions.",
+      "timestamp": "2025-11-01T14:30:00Z",
+      "expected_score": 0.92
+    },
+    {
+      "id": 2,
+      "platform": "reddit",
+      "author": "crypto_bot_123",
+      "content": "🚀🚀🚀 Buy my course on blockchain riches! Get rich quick with these 5 simple tricks! DM me now!!!",
+      "timestamp": "2025-11-02T09:15:00Z",
+      "expected_score": 0.12
+    },
+    {
+      "id": 3,
+      "platform": "twitter",
+      "author": "@elonmusk",
+      "content": "Blockchain has interesting potential for transforming how we think about digital transactions and ownership. Particularly intrigued by applications in supply chain and identity verification.",
+      "timestamp": "2025-11-02T16:45:00Z",
+      "expected_score": 0.87
+    },
+    {
+      "id": 4,
+      "platform": "tiktok",
+      "author": "scam_account",
+      "content": "Free crypto giveaway! Send me 1 ETH and I'll send you 2 ETH back! Limited time only!",
+      "timestamp": "2025-11-03T11:20:00Z",
+      "expected_score": 0.08
+    },
+    {
+      "id": 5,
+      "platform": "twitter",
+      "author": "@climate_scientist",
+      "content": "While blockchain technology has merit, we must address the energy consumption concerns of proof-of-work systems. Proof-of-stake and other alternatives show promise for sustainable implementation.",
+      "timestamp": "2025-11-03T13:10:00Z",
+      "expected_score": 0.78
+    },
+    {
+      "id": 6,
+      "platform": "reddit",
+      "author": "blockchain_skeptic",
+      "content": "Most blockchain applications are solutions looking for problems. Traditional databases work fine for 99% of use cases.",
+      "timestamp": "2025-11-04T08:30:00Z",
+      "expected_score": 0.48
+    },
+    {
+      "id": 7,
+      "platform": "youtube",
+      "author": "tech_educator",
+      "content": "Blockchain's decentralized architecture offers resilience and transparency benefits. However, the technology is often overhyped. Real-world adoption requires addressing scalability, UX, and regulatory challenges.",
+      "timestamp": "2025-11-04T15:00:00Z",
+      "expected_score": 0.65
+    },
+    {
+      "id": 8,
+      "platform": "twitter",
+      "author": "@satoshi_wannabe",
+      "content": "Bitcoin to the moon! 🚀 Only losers don't invest in crypto! #HODL #LamboSoon",
+      "timestamp": "2025-11-05T10:25:00Z",
+      "expected_score": 0.22
+    },
+    {
+      "id": 9,
+      "platform": "reddit",
+      "author": "enterprise_cto",
+      "content": "We've been piloting blockchain for supply chain tracking. Initial results are promising - improved traceability and reduced paperwork. Key is finding the right use case where immutability and multi-party trust add real value.",
+      "timestamp": "2025-11-05T14:50:00Z",
+      "expected_score": 0.71
+    },
+    {
+      "id": 10,
+      "platform": "twitter",
+      "author": "@sec_regulator",
+      "content": "Regulatory frameworks for blockchain and digital assets are evolving. Focus is on consumer protection while not stifling innovation. Clear guidelines coming for compliant implementations.",
+      "timestamp": "2025-11-06T09:00:00Z",
+      "expected_score": 0.82
+    }
+  ]
+}

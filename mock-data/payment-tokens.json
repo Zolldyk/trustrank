@@ -1,0 +1,100 @@
+{
+  "$schema": {
+    "description": "Mock payment tokens for x402 protocol simulation",
+    "type": "object",
+    "properties": {
+      "tokens": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "token": {
+              "type": "string",
+              "format": "uuid",
+              "description": "UUID v4 payment token"
+            },
+            "valid": {
+              "type": "boolean",
+              "description": "Whether the token is currently valid"
+            },
+            "issued_at": {
+              "type": "string",
+              "format": "date-time",
+              "description": "ISO 8601 timestamp when token was issued"
+            },
+            "expires_at": {
+              "type": "string",
+              "format": "date-time",
+              "description": "ISO 8601 timestamp when token expires (optional, not enforced in MVP)"
+            }
+          },
+          "required": ["token", "valid", "issued_at"]
+        }
+      }
+    }
+  },
+  "tokens": [
+    {
+      "token": "550e8400-e29b-41d4-a716-446655440000",
+      "valid": true,
+      "issued_at": "2025-11-11T10:00:00Z"
+    },
+    {
+      "token": "6ba7b810-9dad-11d1-80b4-00c04fd430c8",
+      "valid": true,
+      "issued_at": "2025-11-11T10:15:00Z"
+    },
+    {
+      "token": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+      "valid": true,
+      "issued_at": "2025-11-11T10:30:00Z"
+    },
+    {
+      "token": "8f14e45f-ceea-467a-9af0-e5ba6c65c8e3",
+      "valid": true,
+      "issued_at": "2025-11-11T10:45:00Z"
+    },
+    {
+      "token": "9b59b7a3-8f8d-4e7c-9c5a-1a2b3c4d5e6f",
+      "valid": true,
+      "issued_at": "2025-11-11T11:00:00Z"
+    },
+    {
+      "token": "a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d",
+      "valid": true,
+      "issued_at": "2025-11-11T11:15:00Z"
+    },
+    {
+      "token": "b2c3d4e5-f6a7-4b5c-9d0e-1f2a3b4c5d6e",
+      "valid": true,
+      "issued_at": "2025-11-11T11:30:00Z"
+    },
+    {
+      "token": "c3d4e5f6-a7b8-4c5d-0e1f-2a3b4c5d6e7f",
+      "valid": true,
+      "issued_at": "2025-11-11T11:45:00Z"
+    },
+    {
+      "token": "d4e5f6a7-b8c9-4d5e-1f2a-3b4c5d6e7f8a",
+      "valid": true,
+      "issued_at": "2025-11-11T12:00:00Z"
+    },
+    {
+      "token": "e5f6a7b8-c9d0-4e5f-2a3b-4c5d6e7f8a9b",
+      "valid": true,
+      "issued_at": "2025-11-11T12:15:00Z"
+    },
+    {
+      "token": "f6a7b8c9-d0e1-4f5a-3b4c-5d6e7f8a9b0c",
+      "valid": false,
+      "issued_at": "2025-11-01T10:00:00Z",
+      "expires_at": "2025-11-10T10:00:00Z"
+    },
+    {
+      "token": "a0b1c2d3-e4f5-4a6b-7c8d-9e0f1a2b3c4d",
+      "valid": false,
+      "issued_at": "2025-10-15T08:00:00Z",
+      "expires_at": "2025-10-31T23:59:59Z"
+    }
+  ]
+}

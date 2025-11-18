@@ -1,0 +1,390 @@
+openapi: 3.0.0
+info:
+  title: TrustRank Reputation Oracle API
+  version: 1.0.0
+  description: |
+    RESTful API for querying decentralized reputation scores powered by the OriginTrail DKG.
+
+    This API provides AI agents with real-time access to verifiable reputation scores for social media accounts,
+    calculated using token-weighted PageRank with Sybil detection. All reputation data is stored as Knowledge Assets
+    on the OriginTrail Decentralized Knowledge Graph with full provenance.
+
+    **Authentication:** All endpoints (except /health) require an x402 payment token in the `X-Payment-Token` header.
+
+    **Rate Limiting:** Not enforced in MVP (optional for production).
+  contact:
+    name: TrustRank Team
+    url: https://github.com/trustrank
+  license:
+    name: MIT
+    url: https://opensource.org/licenses/MIT
+
+servers:
+  - url: http://localhost:3000
+    description: Local development server
+
+tags:
+  - name: reputation
+    description: Reputation score queries
+  - name: health
+    description: System health checks
+
+paths:
+  /health:
+    get:
+      tags:
+        - health
+      summary: Health check endpoint
+      description: Returns API server status and timestamp. No authentication required.
+      operationId: getHealth
+      responses:
+        '200':
+          description: API is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                  timestamp:
+                    type: string
+                    format: date-time
+                    example: "2025-11-06T10:30:00Z"
+                  dkg_connected:
+                    type: boolean
+                    example: true
+
+  /reputation/{platform}/{account_id}:
+    get:
+      tags:
+        - reputation
+      summary: Get reputation score for account
+      description: |
+        Returns the full reputation score object for a specified social media account,
+        including score (0.0-1.0), confidence level, Sybil detection flag, and provenance metadata.
+      operationId: getReputation
+      security:
+        - X402PaymentToken: []
+      parameters:
+        - name: platform
+          in: path
+          required: true
+          schema:
+            type: string
+            enum: [twitter, reddit, tiktok, youtube]
+          description: Social media platform
+          example: twitter
+        - name: account_id
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: '^[@a-zA-Z0-9_-]+$'
+          description: Platform-specific username (with or without @ prefix)
+          example: "@elonmusk"
+      responses:
+        '200':
+          description: Reputation score retrieved successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReputationResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+        '503':
+          $ref: '#/components/responses/ServiceUnavailable'
+
+  /verify/{platform}/{account_id}:
+    get:
+      tags:
+        - reputation
+      summary: Verify if account meets trust threshold
+      description: |
+        Returns a boolean indicating whether the account's reputation score exceeds a specified threshold.
+        Useful for quick trustworthiness checks without needing to parse full reputation data.
+      operationId: verifyAccount
+      security:
+        - X402PaymentToken: []
+      parameters:
+        - name: platform
+          in: path
+          required: true
+          schema:
+            type: string
+            enum: [twitter, reddit, tiktok, youtube]
+          description: Social media platform
+          example: twitter
+        - name: account_id
+          in: path
+          required: true
+          schema:
+            type: string
+          description: Platform-specific username
+          example: "@elonmusk"
+        - name: threshold
+          in: query
+          required: false
+          schema:
+            type: number
+            format: float
+            minimum: 0.0
+            maximum: 1.0
+            default: 0.5
+          description: Minimum reputation score for trustworthy classification
+          example: 0.5
+      responses:
+        '200':
+          description: Verification result
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/VerificationResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+        '503':
+          $ref: '#/components/responses/ServiceUnavailable'
+
+  /top-accounts:
+    get:
+      tags:
+        - reputation
+      summary: Get highest reputation accounts
+      description: |
+        Returns a list of accounts with the highest reputation scores for a specified platform.
+        Useful for discovering trustworthy sources and validating algorithm effectiveness.
+      operationId: getTopAccounts
+      security:
+        - X402PaymentToken: []
+      parameters:
+        - name: platform
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [twitter, reddit, tiktok, youtube]
+          description: Social media platform to query
+          example: twitter
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 10
+          description: Maximum number of accounts to return
+          example: 10
+      responses:
+        '200':
+          description: Top accounts retrieved successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TopAccountsResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+        '402':
+          $ref: '#/components/responses/PaymentRequired'
+        '500':
+          $ref: '#/components/responses/InternalServerError'
+        '503':
+          $ref: '#/components/responses/ServiceUnavailable'
+
+components:
+  securitySchemes:
+    X402PaymentToken:
+      type: apiKey
+      in: header
+      name: X-Payment-Token
+      description: |
+        x402 payment token (simulated for MVP). In production, this would be a cryptographic proof
+        of micropayment. For demo, use UUIDs from /mock-data/payment-tokens.json.
+
+  schemas:
+    ReputationResponse:
+      type: object
+      required:
+        - account_id
+        - platform
+        - score
+        - confidence
+        - sybil_suspected
+        - algorithm_version
+        - calculated_at
+      properties:
+        account_id:
+          type: string
+          description: Composite identifier (platform:username)
+          example: "twitter:@elonmusk"
+        platform:
+          type: string
+          enum: [twitter, reddit, tiktok, youtube]
+          example: twitter
+        username:
+          type: string
+          example: "@elonmusk"
+        score:
+          type: number
+          format: float
+          minimum: 0.0
+          maximum: 1.0
+          description: Reputation score (0.0 = lowest trust, 1.0 = highest trust)
+          example: 0.87
+        confidence:
+          type: string
+          enum: [high, medium, low]
+          description: Confidence level derived from score
+          example: high
+        sybil_suspected:
+          type: boolean
+          description: True if account flagged as potential Sybil/bot
+          example: false
+        algorithm_version:
+          type: string
+          description: Algorithm identifier for reproducibility
+          example: "token-weighted-pagerank-v1.0"
+        calculated_at:
+          type: string
+          format: date-time
+          description: Timestamp of score calculation
+          example: "2025-11-06T10:00:00Z"
+        source_dataset:
+          type: string
+          description: Dataset used for calculation
+          example: "guardian-social-graph-2025"
+
+    VerificationResponse:
+      type: object
+      required:
+        - account_id
+        - platform
+        - trustworthy
+        - score
+        - threshold
+      properties:
+        account_id:
+          type: string
+          example: "twitter:@elonmusk"
+        platform:
+          type: string
+          enum: [twitter, reddit, tiktok, youtube]
+          example: twitter
+        trustworthy:
+          type: boolean
+          description: True if score >= threshold
+          example: true
+        score:
+          type: number
+          format: float
+          description: Actual reputation score
+          example: 0.87
+        threshold:
+          type: number
+          format: float
+          description: Threshold used for verification
+          example: 0.5
+
+    TopAccountsResponse:
+      type: object
+      required:
+        - platform
+        - accounts
+        - total
+      properties:
+        platform:
+          type: string
+          enum: [twitter, reddit, tiktok, youtube]
+          example: twitter
+        accounts:
+          type: array
+          items:
+            type: object
+            properties:
+              account_id:
+                type: string
+                example: "twitter:@elonmusk"
+              username:
+                type: string
+                example: "@elonmusk"
+              score:
+                type: number
+                format: float
+                example: 0.87
+              confidence:
+                type: string
+                enum: [high, medium, low]
+                example: high
+        total:
+          type: integer
+          description: Total number of accounts returned
+          example: 10
+
+    ErrorResponse:
+      type: object
+      required:
+        - error
+        - message
+        - statusCode
+      properties:
+        error:
+          type: string
+          description: Error type
+          example: "Not Found"
+        message:
+          type: string
+          description: Human-readable error message
+          example: "Account not found in reputation database"
+        statusCode:
+          type: integer
+          description: HTTP status code
+          example: 404
+
+  responses:
+    BadRequest:
+      description: Invalid request parameters
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+
+    PaymentRequired:
+      description: Missing or invalid payment token
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+
+    NotFound:
+      description: Account not found in reputation database
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+
+    InternalServerError:
+      description: Unexpected server error
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'
+
+    ServiceUnavailable:
+      description: DKG Edge Node unreachable
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorResponse'

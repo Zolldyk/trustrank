@@ -1,0 +1,189 @@
+{
+  "name": "trustrank-reputation-oracle",
+  "version": "1.0.0",
+  "description": "Decentralized reputation oracle for social media accounts powered by OriginTrail DKG",
+  "server": {
+    "url": "http://localhost:3000",
+    "description": "Local development server"
+  },
+  "authentication": {
+    "type": "apiKey",
+    "header": "X-Payment-Token",
+    "description": "x402 payment token (simulated for MVP). In production, this would be a cryptographic proof of micropayment. For demo, use UUIDs from /mock-data/payment-tokens.json.",
+    "token_source": "/mock-data/payment-tokens.json"
+  },
+  "tools": [
+    {
+      "name": "check_reputation",
+      "description": "Get reputation score (0.0-1.0) for social media account",
+      "endpoint": "/reputation/:platform/:account_id",
+      "method": "GET",
+      "parameters": {
+        "platform": {
+          "type": "string",
+          "enum": ["twitter", "reddit", "tiktok", "youtube"],
+          "description": "Social media platform",
+          "required": true,
+          "location": "path"
+        },
+        "account_id": {
+          "type": "string",
+          "pattern": "^[@a-zA-Z0-9_-]+$",
+          "description": "Platform-specific username (with or without @ prefix)",
+          "required": true,
+          "location": "path"
+        }
+      },
+      "required_headers": ["X-Payment-Token"],
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "account_id": {
+            "type": "string",
+            "description": "Composite identifier (platform:username)"
+          },
+          "platform": {
+            "type": "string"
+          },
+          "username": {
+            "type": "string"
+          },
+          "score": {
+            "type": "number",
+            "description": "Reputation score (0.0 = lowest trust, 1.0 = highest trust)"
+          },
+          "confidence": {
+            "type": "string",
+            "enum": ["high", "medium", "low"]
+          },
+          "sybil_suspected": {
+            "type": "boolean"
+          },
+          "algorithm_version": {
+            "type": "string"
+          },
+          "calculated_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    },
+    {
+      "name": "verify_account",
+      "description": "Check if account is trustworthy above threshold",
+      "endpoint": "/verify/:platform/:account_id",
+      "method": "GET",
+      "parameters": {
+        "platform": {
+          "type": "string",
+          "enum": ["twitter", "reddit", "tiktok", "youtube"],
+          "description": "Social media platform",
+          "required": true,
+          "location": "path"
+        },
+        "account_id": {
+          "type": "string",
+          "pattern": "^[@a-zA-Z0-9_-]+$",
+          "description": "Platform-specific username",
+          "required": true,
+          "location": "path"
+        },
+        "threshold": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "default": 0.5,
+          "description": "Minimum reputation score for trustworthy classification",
+          "required": false,
+          "location": "query"
+        }
+      },
+      "required_headers": ["X-Payment-Token"],
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "account_id": {
+            "type": "string"
+          },
+          "platform": {
+            "type": "string"
+          },
+          "trustworthy": {
+            "type": "boolean",
+            "description": "True if score >= threshold"
+          },
+          "score": {
+            "type": "number"
+          },
+          "threshold": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_top_accounts",
+      "description": "Get highest reputation accounts for platform",
+      "endpoint": "/top-accounts",
+      "method": "GET",
+      "parameters": {
+        "platform": {
+          "type": "string",
+          "enum": ["twitter", "reddit", "tiktok", "youtube"],
+          "description": "Social media platform to query",
+          "required": true,
+          "location": "query"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10,
+          "description": "Maximum number of accounts to return",
+          "required": false,
+          "location": "query"
+        }
+      },
+      "required_headers": ["X-Payment-Token"],
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "platform": {
+            "type": "string"
+          },
+          "accounts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "account_id": {
+                  "type": "string"
+                },
+                "username": {
+                  "type": "string"
+                },
+                "score": {
+                  "type": "number"
+                },
+                "confidence": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "total": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  ],
+  "error_codes": {
+    "400": "Bad Request - Invalid parameters",
+    "402": "Payment Required - Missing/invalid X-Payment-Token",
+    "404": "Not Found - Account not found in DKG",
+    "500": "Internal Server Error",
+    "503": "Service Unavailable - DKG node unreachable"
+  }
+}

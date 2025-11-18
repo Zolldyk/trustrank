@@ -1,0 +1,14 @@
+{
+  "name": "dkg-publishing-bridge",
+  "version": "1.0.0",
+  "description": "REST API bridge for DKG SDK to enable Python script publishing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dkg.js": "^6.0.0"
+  }
+}

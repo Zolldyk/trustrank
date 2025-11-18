@@ -1,0 +1,3113 @@
+{
+  "detection_metadata": {
+    "algorithm": "louvain-community-detection",
+    "threshold": 0.45,
+    "total_clusters": 15,
+    "flagged_clusters": 2,
+    "timestamp": "2025-11-11T21:07:47Z"
+  },
+  "sybil_accounts": [
+    {
+      "account_id": "youtube:blockchain_dev_5584",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:devops_pro_6422",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ml_engineer_9425",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_4350",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team9494",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_939",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_7978",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@cloud_architect_1035",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_7847",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.9843",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ml_engineer_9363",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@cloud_architect.803",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_3902",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_4540",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_8463",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team6709",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@innovation_lab.4320",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.9417",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/open_source2726",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@startup_founder.1179",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.7998",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect1295",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/blockchain_dev2242",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_1616",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_8692",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect8324",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/devops_pro1940",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team5480",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert9127",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.6645",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@community_leader_4160",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_3162",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:blockchain_dev_8473",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_reviewer_462",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_7357",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_8495",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_8631",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_1322",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:blockchain_dev_7757",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.2408",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/devops_pro1248",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_424",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:game_streamer_4159",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@web3_builder_364",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/content_creator6614",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:data_scientist_8204",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_6022",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_5201",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ml_engineer_4042",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_5337",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@community_leader.3073",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_3026",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/game_streamer2784",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_guru_6205",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_2628",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ai_researcher8972",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_9830",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_2320",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:research_team_1984",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_guru4672",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/devops_pro58",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:startup_founder_9978",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_525",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/blockchain_dev8563",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_guru3639",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_reviewer.5681",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ai_researcher_3501",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@digital_artist_2705",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.6881",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_5991",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder1559",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@innovation_lab.7764",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer8798",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_2233",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_9416",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/innovation_lab8436",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_guru_4583",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_5872",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect4736",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@code_mentor.2619",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@digital_artist_4634",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer1902",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@web3_builder_8273",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.2811",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_2039",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist5919",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_2412",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ai_researcher_6288",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:cloud_architect_1002",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@startup_founder.4929",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:crypto_enthusiast_5379",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/startup_founder8767",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_guru_1836",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.989",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/content_creator6523",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_7655",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@open_source.2409",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@community_leader_8956",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@cloud_architect.6916",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@web3_builder_933",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_3772",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@cloud_architect.7130",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_1799",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer9313",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_6141",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@cloud_architect_6887",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_6458",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_reviewer.4812",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/game_streamer6559",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_9734",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_6629",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:research_team_2814",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/code_mentor9567",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_7790",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@security_expert.3784",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_9002",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/startup_founder5691",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert4236",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_1235",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:digital_artist_4526",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:digital_artist_4013",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@security_expert_8052",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/startup_founder2357",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_141",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.3475",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:startup_founder_9781",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@digital_artist_8081",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:cloud_architect_8083",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ml_engineer_105",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@web3_builder.9589",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/devops_pro1010",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@web3_builder_3752",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist1518",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/code_mentor3398",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_5663",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ml_engineer_190",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@blockchain_dev.6284",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder8902",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer1319",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/innovation_lab1760",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ml_engineer_1795",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/innovation_lab2128",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:devops_pro_1599",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@data_scientist.2091",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@open_source.4634",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist1390",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.3633",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder7295",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer3616",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@ml_engineer.2877",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_7155",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder3532",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@ml_engineer.328",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_2164",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert6002",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@content_creator.4616",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_4252",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_2793",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@security_expert.920",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_6165",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist890",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@security_expert_190",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader4356",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader3903",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_3095",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_8646",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_reviewer.322",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:game_streamer_2738",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer1171",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:data_scientist_9391",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_reviewer.3906",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:innovation_lab_6649",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/blockchain_dev363",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@research_team.2354",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@web3_builder.7712",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_6660",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_5050",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ml_engineer_9809",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_7499",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist9340",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team6089",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.954",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader3746",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_8319",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_1491",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ai_researcher_2713",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_8127",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/blockchain_dev608",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:content_creator_1736",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@community_leader_804",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@web3_builder.3783",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_guru1883",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.2862",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_1599",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:crypto_enthusiast_4141",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@cloud_architect_733",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_7611",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@cloud_architect.5079",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@startup_founder.7099",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_8202",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:innovation_lab_3836",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_3542",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_5107",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:web3_builder_519",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/devops_pro8693",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team1930",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_5553",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_1159",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_8165",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:digital_artist_8093",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_3936",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/open_source8840",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_9878",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_4910",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_9722",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/innovation_lab3878",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@crypto_enthusiast.5094",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_reviewer2657",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@cloud_architect_8189",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_reviewer9359",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_504",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_9152",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_9472",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_2393",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_1349",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_5061",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:code_mentor_4619",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_568",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_559",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_3337",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:code_mentor_4332",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:digital_artist_9809",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:cloud_architect_7554",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/game_streamer1686",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@cloud_architect_4183",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_5416",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist6332",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_1017",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ml_engineer_2946",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ml_engineer_1964",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_8053",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_6944",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@open_source.1667",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@security_expert_1249",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist7234",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.7363",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder5792",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_guru_6409",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@security_expert.4483",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.9541",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_5643",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@content_creator.4749",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/startup_founder3297",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:code_mentor_7852",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.4076",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_395",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_reviewer.8012",
+      "community_id": 7,
+      "internal_ratio": 0.4704697986577181,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_7973",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:community_leader_4754",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_1492",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_3134",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/devops_pro6994",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_4731",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/startup_founder3548",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/open_source3846",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@community_leader.4214",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@startup_founder.5983",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.5629",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_4003",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_559",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:crypto_enthusiast_5157",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_2656",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/open_source813",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@research_team.6632",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:startup_founder_9826",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_9619",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_8061",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:crypto_enthusiast_5481",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert9428",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_6888",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_5071",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:content_creator_3896",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.6238",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/content_creator531",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert9348",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@startup_founder.9301",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/crypto_enthusiast5814",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_9732",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ai_researcher8271",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_7022",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect9730",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@community_leader.5979",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:digital_artist_7411",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer2205",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_3447",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_6780",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_1171",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team8202",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@research_team.1953",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@digital_artist_5019",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader2973",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_guru_159",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_4557",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.1445",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@community_leader_5615",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@community_leader_4814",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_reviewer_4691",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_8404",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ai_researcher_6398",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_462",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@ai_researcher.5250",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@ml_engineer.6696",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader672",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:research_team_8770",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_40",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:web3_builder_8250",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_guru_3790",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ai_researcher7474",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_7256",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_735",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.6923",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_1072",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@digital_artist.2662",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_5635",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@security_expert_3109",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/game_streamer5453",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ai_researcher1789",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ml_engineer_6631",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@digital_artist_5736",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist5365",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder62",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_7655",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/blockchain_dev1937",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_4045",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/content_creator8572",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_reviewer5637",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_4614",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_guru7659",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:community_leader_2396",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_1889",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_reviewer3196",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist7100",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:devops_pro_1602",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_guru6128",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_4988",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team5248",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@research_team.1247",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@cloud_architect.2680",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@digital_artist_1429",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader7717",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@digital_artist.738",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:research_team_9022",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@cloud_architect_475",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/blockchain_dev2272",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_3649",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_6172",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:cloud_architect_1052",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@web3_builder_845",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist4492",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@digital_artist_9894",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_reviewer7232",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/code_mentor5877",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist5190",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/code_mentor9808",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.4596",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.8775",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader4459",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_7959",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@data_scientist.179",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ml_engineer_8050",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:data_scientist_4134",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/content_creator9585",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@innovation_lab.2431",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_1726",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_4590",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_2227",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect623",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ai_researcher_7397",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@security_expert_4488",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_reviewer.7399",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@content_creator.3708",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_6312",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:crypto_enthusiast_8845",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer6252",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.811",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_7436",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_356",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_3580",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_guru_8014",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:blockchain_dev_9770",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_2237",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_3185",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect5304",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@open_source_1791",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_1030",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_8126",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@ml_engineer.6046",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/tech_guru3047",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@open_source.3564",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@startup_founder.6711",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_6684",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@crypto_enthusiast.9335",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_reviewer_9919",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team3408",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/crypto_enthusiast8321",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@ml_engineer.4224",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@web3_builder.2837",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@community_leader.4660",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/community_leader9864",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_4582",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:startup_founder_4359",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@research_team.1364",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/crypto_enthusiast7581",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect2289",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.8307",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_reviewer_9751",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:code_mentor_6945",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team74",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder2334",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_reviewer_1608",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@web3_builder_785",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@crypto_enthusiast.2859",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:game_streamer_5584",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@tech_guru_2897",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@code_mentor_8552",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@crypto_enthusiast.8530",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/crypto_enthusiast6767",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/open_source9946",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@content_creator.9871",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@research_team.5776",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert9187",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_823",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@web3_builder.7730",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/innovation_lab7593",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist2203",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_1049",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@security_expert.7559",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_4668",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@innovation_lab.3995",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_5912",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_3344",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@crypto_enthusiast.2174",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_reviewer_1339",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/code_mentor6639",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@crypto_enthusiast_9442",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/content_creator3034",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:web3_builder_5307",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@security_expert.2500",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:web3_builder_2854",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@blockchain_dev.725",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist6975",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/startup_founder8727",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@innovation_lab_3366",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:ai_researcher_7148",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@code_mentor.2169",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:security_expert_63",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_2035",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@digital_artist.1108",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:crypto_enthusiast_5649",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@startup_founder_5701",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@game_streamer_8609",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist3772",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@content_creator.1167",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:data_scientist_3676",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@game_streamer.1390",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:game_streamer_1977",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@security_expert_4123",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ai_researcher1078",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_9746",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@security_expert.1701",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder7053",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_guru.6942",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/research_team6767",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/digital_artist5737",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect1971",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@security_expert.8622",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@security_expert_763",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:content_creator_2169",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:web3_builder_6277",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:research_team_5169",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/ml_engineer97",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_guru_3729",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:content_creator_925",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_4139",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:tech_guru_9698",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@open_source.877",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/cloud_architect601",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@innovation_lab.1845",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@devops_pro_8364",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_8614",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@cloud_architect_2253",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/content_creator8565",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:game_streamer_3694",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@crypto_enthusiast.4944",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist3034",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@research_team_6313",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert2137",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/security_expert9894",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_1934",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/data_scientist368",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@crypto_enthusiast.5850",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:open_source_9061",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ml_engineer_675",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@devops_pro.7421",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@open_source.9249",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/web3_builder9262",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@data_scientist_5739",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@tech_reviewer.1222",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:cloud_architect_4769",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@digital_artist.3182",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:innovation_lab_4044",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "youtube:cloud_architect_9234",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "tiktok:@data_scientist.8137",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@blockchain_dev_2279",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@ai_researcher_4914",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "twitter:@content_creator_4562",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    },
+    {
+      "account_id": "reddit:u/code_mentor7966",
+      "community_id": 11,
+      "internal_ratio": 0.5010351966873706,
+      "sybil_suspected": true
+    }
+  ]
+}
